@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sorteio – Cliente Premiado Dezembro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #0057b8;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            margin-top: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+        }
+        h2 {
+            color: #0057b8;
+        }
+        .btn {
+            background: #0057b8;
+            color: white;
+            padding: 14px 25px;
+            display: inline-block;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 18px;
+            margin-top: 15px;
+        }
+        .btn:hover {
+            background: #004a9c;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎉 Sorteio – Cliente Premiado Dezembro 🎉</h1>
+</header>
+
+<div class="container">
+    <h2>Quem está participando?</h2>
+    <p>Todos os clientes que realizaram os pagamentos em dia no mês de <strong>Dezembro</strong>.</p>
+
+    <h2>Como funciona?</h2>
+    <ul>
+        <li>Confira se seu nome está na lista oficial de participantes.</li>
+        <li>O sorteio será realizado de forma totalmente transparente.</li>
+        <li>O resultado será divulgado no Instagram e no site da empresa.</li>
+    </ul>
+
+    <h2>Regras</h2>
+    <ul>
+        <li>Cliente deve estar adimplente no mês de Dezembro.</li>
+        <li>Pagamento deve ter sido realizado até a data de vencimento.</li>
+        <li>O sorteado deve autorizar uso de imagem e nome.</li>
+        <li>Se não houver resposta em 48 horas, um novo sorteio será realizado.</li>
+    </ul>
+
+    <a class="btn" href="https://wheelofnames.com" target="_blank">👉 Participar do Sorteio</a>
+</div>
+
+<footer>
+    © 2025 Sua Empresa – Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
